@@ -1,7 +1,7 @@
 # Implementation of logistic regression model to predict the placement status of student
 
 ## Aim :
-To write a program to implement the the Logistic Regression Model to Predict the Placement Status of Student.
+To write a program to implement the the logistic regression model to predict the placement status of student.
 
 ## Equipments required :
 1. Hardware – PCs
